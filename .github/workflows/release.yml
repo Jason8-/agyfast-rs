@@ -4,6 +4,7 @@ name: release
 on:
   push:
     tags: ["v*"]
+  workflow_dispatch:
 
 # Build jobs run third-party build scripts: read-only token, no stored credentials.
 permissions:
